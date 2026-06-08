@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6dc47e902568468a9c99ae0d30d969aa {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6dc47e902568468a9c99ae0d30d969aa" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6dc47e902568468a9c99ae0d30d969aa = L.map(
+                "map_6dc47e902568468a9c99ae0d30d969aa",
+                {
+                    center: [-0.0236, 37.9062],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_93ec3fef75c4a654c4c0e9e015dc4697 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_93ec3fef75c4a654c4c0e9e015dc4697.addTo(map_6dc47e902568468a9c99ae0d30d969aa);
+        
+    
+            var marker_89ecb929663ca699547323626718a11c = L.marker(
+                [-1.2921, 36.8219],
+                {
+}
+            ).addTo(map_6dc47e902568468a9c99ae0d30d969aa);
+        
+    
+        var popup_6700341f92dbb8f5a74289ca02aac50c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ed041c80d5b75dc6e3e3d179bf4f197 = $(`<div id="html_7ed041c80d5b75dc6e3e3d179bf4f197" style="width: 100.0%; height: 100.0%;">Nairobi</div>`)[0];
+                popup_6700341f92dbb8f5a74289ca02aac50c.setContent(html_7ed041c80d5b75dc6e3e3d179bf4f197);
+            
+        
+
+        marker_89ecb929663ca699547323626718a11c.bindPopup(popup_6700341f92dbb8f5a74289ca02aac50c)
+        ;
+
+        
+    
+</script>
+</html>
